@@ -1,4 +1,4 @@
-﻿{
+{
   "argentina": { "teamId": "argentina", "elo": 2140, "fifaRank": 2, "recentForm": ["W", "W", "D", "W", "W"], "goalsForAvg": 2.1, "goalsAgainstAvg": 0.7, "attackStrength": 92, "defenseStrength": 88, "injuriesImpact": 4, "notes": "Elite attack, tournament experience, strong recent form." },
   "austria": { "teamId": "austria", "elo": 1840, "fifaRank": 25, "recentForm": ["W", "D", "W", "L", "W"], "goalsForAvg": 1.5, "goalsAgainstAvg": 1.1, "attackStrength": 78, "defenseStrength": 75, "injuriesImpact": 8, "notes": "Organized, intense pressing, good mid-block." },
   "algeria": { "teamId": "algeria", "elo": 1775, "fifaRank": 35, "recentForm": ["W", "L", "W", "D", "W"], "goalsForAvg": 1.6, "goalsAgainstAvg": 1.0, "attackStrength": 77, "defenseStrength": 73, "injuriesImpact": 6, "notes": "Direct transitions and experienced attackers." },

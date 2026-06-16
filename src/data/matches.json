@@ -1,4 +1,4 @@
-﻿[
+[
   { "id": "m-arg-aut", "date": "2026-06-16", "time": "19:00", "homeTeamId": "argentina", "awayTeamId": "austria", "group": "J", "phase": "Group stage", "status": "scheduled", "venue": "Kansas City" },
   { "id": "m-alg-jor", "date": "2026-06-16", "time": "16:00", "homeTeamId": "algeria", "awayTeamId": "jordan", "group": "J", "phase": "Group stage", "status": "scheduled", "venue": "Vancouver" },
   { "id": "m-fra-sen", "date": "2026-06-16", "time": "13:00", "homeTeamId": "france", "awayTeamId": "senegal", "group": "I", "phase": "Group stage", "status": "scheduled", "venue": "Philadelphia" },

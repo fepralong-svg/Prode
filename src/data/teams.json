@@ -1,4 +1,4 @@
-﻿[
+[
   { "id": "argentina", "name": "Argentina", "flag": "🇦🇷", "group": "J", "confederation": "CONMEBOL", "fifaRank": 2, "elo": 2140, "bestWorldCup": "Champion 1978, 1986, 2022" },
   { "id": "austria", "name": "Austria", "flag": "🇦🇹", "group": "J", "confederation": "UEFA", "fifaRank": 25, "elo": 1840, "bestWorldCup": "Third place 1954" },
   { "id": "algeria", "name": "Algeria", "flag": "🇩🇿", "group": "J", "confederation": "CAF", "fifaRank": 35, "elo": 1775, "bestWorldCup": "Round of 16 2014" },
