@@ -40,6 +40,8 @@ Editá `src/data/matches.json` y agregá:
 
 Los `homeTeamId` y `awayTeamId` deben existir en `teams.json` y `teamStats.json`.
 
+Los horarios del fixture están cargados en **ART (Argentina)** para uso personal del dashboard. Si copiás horarios de una fuente en ET o en hora local de la sede, convertílos antes de editar el JSON.
+
 ## Cómo calcula una predicción
 
 El motor está en `src/lib/predictionEngine.js`. Usa:
