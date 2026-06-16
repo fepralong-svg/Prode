@@ -1,0 +1,16 @@
+﻿[
+  { "id": "argentina", "name": "Argentina", "flag": "🇦🇷", "group": "J", "confederation": "CONMEBOL", "fifaRank": 2, "elo": 2140, "bestWorldCup": "Champion 1978, 1986, 2022" },
+  { "id": "austria", "name": "Austria", "flag": "🇦🇹", "group": "J", "confederation": "UEFA", "fifaRank": 25, "elo": 1840, "bestWorldCup": "Third place 1954" },
+  { "id": "algeria", "name": "Algeria", "flag": "🇩🇿", "group": "J", "confederation": "CAF", "fifaRank": 35, "elo": 1775, "bestWorldCup": "Round of 16 2014" },
+  { "id": "jordan", "name": "Jordan", "flag": "🇯🇴", "group": "J", "confederation": "AFC", "fifaRank": 64, "elo": 1610, "bestWorldCup": "Debut" },
+  { "id": "france", "name": "France", "flag": "🇫🇷", "group": "I", "confederation": "UEFA", "fifaRank": 3, "elo": 2085, "bestWorldCup": "Champion 1998, 2018" },
+  { "id": "senegal", "name": "Senegal", "flag": "🇸🇳", "group": "I", "confederation": "CAF", "fifaRank": 19, "elo": 1815, "bestWorldCup": "Quarter-finals 2002" },
+  { "id": "norway", "name": "Norway", "flag": "🇳🇴", "group": "I", "confederation": "UEFA", "fifaRank": 29, "elo": 1790, "bestWorldCup": "Round of 16 1998" },
+  { "id": "iraq", "name": "Iraq", "flag": "🇮🇶", "group": "I", "confederation": "AFC", "fifaRank": 58, "elo": 1605, "bestWorldCup": "Group stage 1986" },
+  { "id": "spain", "name": "Spain", "flag": "🇪🇸", "group": "H", "confederation": "UEFA", "fifaRank": 1, "elo": 2110, "bestWorldCup": "Champion 2010" },
+  { "id": "uruguay", "name": "Uruguay", "flag": "🇺🇾", "group": "H", "confederation": "CONMEBOL", "fifaRank": 12, "elo": 1935, "bestWorldCup": "Champion 1930, 1950" },
+  { "id": "saudi-arabia", "name": "Saudi Arabia", "flag": "🇸🇦", "group": "H", "confederation": "AFC", "fifaRank": 60, "elo": 1585, "bestWorldCup": "Round of 16 1994" },
+  { "id": "cape-verde", "name": "Cape Verde", "flag": "🇨🇻", "group": "H", "confederation": "CAF", "fifaRank": 68, "elo": 1540, "bestWorldCup": "Debut" },
+  { "id": "brazil", "name": "Brazil", "flag": "🇧🇷", "group": "G", "confederation": "CONMEBOL", "fifaRank": 5, "elo": 2050, "bestWorldCup": "Champion x5" },
+  { "id": "germany", "name": "Germany", "flag": "🇩🇪", "group": "E", "confederation": "UEFA", "fifaRank": 8, "elo": 1995, "bestWorldCup": "Champion x4" }
+]

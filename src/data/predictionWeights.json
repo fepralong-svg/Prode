@@ -1,0 +1,11 @@
+﻿{
+  "elo": 0.34,
+  "fifaRank": 0.16,
+  "recentForm": 0.16,
+  "attack": 0.14,
+  "defense": 0.12,
+  "injuries": 0.05,
+  "phaseContext": 0.03,
+  "baseGoals": 1.25,
+  "maxGoalsEvaluated": 6
+}

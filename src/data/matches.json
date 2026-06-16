@@ -1,0 +1,14 @@
+﻿[
+  { "id": "m-arg-aut", "date": "2026-06-16", "time": "19:00", "homeTeamId": "argentina", "awayTeamId": "austria", "group": "J", "phase": "Group stage", "status": "scheduled", "venue": "Kansas City" },
+  { "id": "m-alg-jor", "date": "2026-06-16", "time": "16:00", "homeTeamId": "algeria", "awayTeamId": "jordan", "group": "J", "phase": "Group stage", "status": "scheduled", "venue": "Vancouver" },
+  { "id": "m-fra-sen", "date": "2026-06-16", "time": "13:00", "homeTeamId": "france", "awayTeamId": "senegal", "group": "I", "phase": "Group stage", "status": "scheduled", "venue": "Philadelphia" },
+  { "id": "m-nor-irq", "date": "2026-06-16", "time": "22:00", "homeTeamId": "norway", "awayTeamId": "iraq", "group": "I", "phase": "Group stage", "status": "scheduled", "venue": "Seattle" },
+  { "id": "m-spa-cpv", "date": "2026-06-15", "time": "16:00", "homeTeamId": "spain", "awayTeamId": "cape-verde", "group": "H", "phase": "Group stage", "status": "finished", "venue": "Dallas", "score": "3-0" },
+  { "id": "m-uru-ksa", "date": "2026-06-15", "time": "19:00", "homeTeamId": "uruguay", "awayTeamId": "saudi-arabia", "group": "H", "phase": "Group stage", "status": "finished", "venue": "Houston", "score": "2-1" },
+  { "id": "m-arg-alg", "date": "2026-06-22", "time": "19:00", "homeTeamId": "argentina", "awayTeamId": "algeria", "group": "J", "phase": "Group stage", "status": "scheduled", "venue": "Los Angeles" },
+  { "id": "m-aus-jor", "date": "2026-06-22", "time": "16:00", "homeTeamId": "austria", "awayTeamId": "jordan", "group": "J", "phase": "Group stage", "status": "scheduled", "venue": "San Francisco Bay Area" },
+  { "id": "m-arg-jor", "date": "2026-06-27", "time": "18:00", "homeTeamId": "jordan", "awayTeamId": "argentina", "group": "J", "phase": "Group stage", "status": "scheduled", "venue": "Miami" },
+  { "id": "m-aus-alg", "date": "2026-06-27", "time": "18:00", "homeTeamId": "austria", "awayTeamId": "algeria", "group": "J", "phase": "Group stage", "status": "scheduled", "venue": "Boston" },
+  { "id": "m-fra-nor", "date": "2026-06-22", "time": "13:00", "homeTeamId": "france", "awayTeamId": "norway", "group": "I", "phase": "Group stage", "status": "scheduled", "venue": "Atlanta" },
+  { "id": "m-spa-uru", "date": "2026-06-21", "time": "19:00", "homeTeamId": "spain", "awayTeamId": "uruguay", "group": "H", "phase": "Group stage", "status": "scheduled", "venue": "New York/New Jersey" }
+]
